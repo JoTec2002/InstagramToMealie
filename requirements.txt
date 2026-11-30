@@ -12,7 +12,7 @@ Jinja2==3.1.6
 MarkupSafe==3.0.4
 playwright==1.64.1
 pyee==13.0.1
-pyotp==2.10.0
+pyotp==2.12.0
 python-dotenv==1.2.4
 requests==2.34.2
 typing_extensions==4.16.0
